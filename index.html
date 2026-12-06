@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Jesus em Cenas: a vida de Jesus em cenas animadas e tocáveis, com quase nenhum texto. Feito para crianças bem pequenas, com um adulto por perto.">
+<meta name="theme-color" content="#fff3dc">
+<title>Jesus em Cenas — para os pequeninos</title>
+<link rel="stylesheet" href="css/cenas.css?v=6">
+</head>
+<body>
+<header class="topo">
+  <h1>Jesus em Cenas <small>para os pequeninos</small></h1>
+  <div class="controles">
+    <button id="btn-som" class="ctl" aria-pressed="false"><span class="ic" aria-hidden="true">🔇</span><span class="rot">Som: desligado</span></button>
+    <button id="btn-voz" class="ctl" aria-pressed="false"><span class="ic" aria-hidden="true">🤫</span><span class="rot">Voz: desligada</span></button>
+    <button id="btn-calmo" class="ctl" aria-pressed="false"><span class="ic" aria-hidden="true">🐢</span><span class="rot">Movimento calmo: não</span></button>
+  </div>
+</header>
+<main>
+  <div class="area"><div id="palco" role="img" aria-live="polite"></div></div>
+  <section class="legenda">
+    <p id="texto"></p>
+    <a id="ref" target="_blank" rel="noopener noreferrer" hidden></a>
+  </section>
+</main>
+<nav class="nav" aria-label="Cenas">
+  <button id="ant" class="seta" aria-label="Cena anterior">◀</button>
+  <div id="pontos" role="tablist"></div>
+  <button id="prox" class="seta" aria-label="Próxima cena">▶</button>
+</nav>
+<script type="module" src="js/cenas.js?v=4"></script>
+</body>
+</html>

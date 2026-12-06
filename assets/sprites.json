@@ -1,0 +1,354 @@
+{
+ "jesus-em-pe": {
+  "w": 294,
+  "h": 677
+ },
+ "jesus-bracos-abertos": {
+  "w": 525,
+  "h": 677
+ },
+ "jesus-mao-levantada": {
+  "w": 381,
+  "h": 677
+ },
+ "jesus-andando": {
+  "w": 325,
+  "h": 677
+ },
+ "jesus-com-ovelha": {
+  "w": 261,
+  "h": 677
+ },
+ "jesus-com-pao": {
+  "w": 267,
+  "h": 677
+ },
+ "jesus-sentado": {
+  "w": 290,
+  "h": 452
+ },
+ "jesus-ovelha-no-colo": {
+  "w": 264,
+  "h": 676
+ },
+ "jesus-maos-abertas": {
+  "w": 464,
+  "h": 678
+ },
+ "bebe-jesus": {
+  "w": 357,
+  "h": 188
+ },
+ "jesus-orando": {
+  "w": 333,
+  "h": 632
+ },
+ "jesus-menino": {
+  "w": 235,
+  "h": 616
+ },
+ "jesus-menino-ferramenta": {
+  "w": 248,
+  "h": 631
+ },
+ "maria": {
+  "w": 256,
+  "h": 677
+ },
+ "maria-com-bebe": {
+  "w": 430,
+  "h": 497
+ },
+ "jose": {
+  "w": 294,
+  "h": 677
+ },
+ "jose-andando": {
+  "w": 342,
+  "h": 678
+ },
+ "pastor-barbudo": {
+  "w": 361,
+  "h": 677
+ },
+ "pastor-menino": {
+  "w": 292,
+  "h": 671
+ },
+ "anjo-voando": {
+  "w": 334,
+  "h": 400
+ },
+ "joao-batista": {
+  "w": 305,
+  "h": 553
+ },
+ "homem-grisalho": {
+  "w": 225,
+  "h": 499
+ },
+ "homem-grisalho-andando": {
+  "w": 245,
+  "h": 478
+ },
+ "homem-com-bebe": {
+  "w": 235,
+  "h": 680
+ },
+ "homem-turbante": {
+  "w": 210,
+  "h": 455
+ },
+ "anciao-branco": {
+  "w": 211,
+  "h": 458
+ },
+ "mulher-jovem-vermelho": {
+  "w": 186,
+  "h": 448
+ },
+ "paralitico-na-maca": {
+  "w": 657,
+  "h": 213
+ },
+ "jovem-faixa-na-cabeca": {
+  "w": 228,
+  "h": 592
+ },
+ "mulher-laranja": {
+  "w": 241,
+  "h": 592
+ },
+ "velho-com-cajado": {
+  "w": 283,
+  "h": 601
+ },
+ "ovelha": {
+  "w": 391,
+  "h": 319
+ },
+ "ovelha-deitada": {
+  "w": 408,
+  "h": 277
+ },
+ "cordeiro": {
+  "w": 282,
+  "h": 289
+ },
+ "ovelha-nos-espinhos": {
+  "w": 418,
+  "h": 333
+ },
+ "jumentinho": {
+  "w": 298,
+  "h": 362
+ },
+ "boi": {
+  "w": 460,
+  "h": 301
+ },
+ "burro": {
+  "w": 350,
+  "h": 372
+ },
+ "pomba": {
+  "w": 264,
+  "h": 300
+ },
+ "passaro-azul": {
+  "w": 281,
+  "h": 241
+ },
+ "passaro-vermelho": {
+  "w": 280,
+  "h": 241
+ },
+ "manjedoura": {
+  "w": 408,
+  "h": 253
+ },
+ "mesa-ceia": {
+  "w": 408,
+  "h": 247
+ },
+ "bacia-e-toalha": {
+  "w": 387,
+  "h": 229
+ },
+ "serrote": {
+  "w": 141,
+  "h": 282
+ },
+ "tumulo-fechado": {
+  "w": 437,
+  "h": 282
+ },
+ "tumulo-aberto": {
+  "w": 534,
+  "h": 304
+ },
+ "cruz": {
+  "w": 244,
+  "h": 348
+ },
+ "palma": {
+  "w": 333,
+  "h": 335
+ },
+ "lamparina": {
+  "w": 295,
+  "h": 181
+ },
+ "oliveira": {
+  "w": 366,
+  "h": 368
+ },
+ "menino": {
+  "w": 320,
+  "h": 803
+ },
+ "menina-trancas": {
+  "w": 339,
+  "h": 805
+ },
+ "menina-verde": {
+  "w": 376,
+  "h": 809
+ },
+ "menino-correndo": {
+  "w": 526,
+  "h": 804
+ },
+ "menina-sentada": {
+  "w": 401,
+  "h": 714
+ },
+ "crianca-acenando": {
+  "w": 415,
+  "h": 692
+ },
+ "homem-curado": {
+  "w": 492,
+  "h": 814
+ },
+ "maria-madalena": {
+  "w": 343,
+  "h": 803
+ },
+ "anjo-bracos-abertos": {
+  "w": 832,
+  "h": 664
+ },
+ "anjo-maos-juntas": {
+  "w": 443,
+  "h": 663
+ },
+ "anjo-maos-peito": {
+  "w": 388,
+  "h": 663
+ },
+ "anjo-voando-lado": {
+  "w": 649,
+  "h": 661
+ },
+ "anjo-sentado-pedra": {
+  "w": 580,
+  "h": 664
+ },
+ "jesus-subindo": {
+  "w": 468,
+  "h": 676
+ },
+ "pedro-sentado": {
+  "w": 415,
+  "h": 706
+ },
+ "joao-sentado": {
+  "w": 396,
+  "h": 692
+ },
+ "tiago-sentado": {
+  "w": 415,
+  "h": 707
+ },
+ "joao-dormindo": {
+  "w": 436,
+  "h": 668
+ },
+ "pedro-olhando-alto": {
+  "w": 368,
+  "h": 735
+ },
+ "joao-olhando-alto": {
+  "w": 351,
+  "h": 726
+ },
+ "tiago-olhando-alto": {
+  "w": 368,
+  "h": 734
+ },
+ "pedro-alegre": {
+  "w": 511,
+  "h": 736
+ },
+ "jesus-no-jumentinho": {
+  "w": 524,
+  "h": 712
+ },
+ "jesus-no-jumentinho-passo": {
+  "w": 562,
+  "h": 705
+ },
+ "ave-azul-cima": {
+  "w": 518,
+  "h": 437
+ },
+ "ave-azul-meio": {
+  "w": 692,
+  "h": 306
+ },
+ "ave-azul-baixo": {
+  "w": 552,
+  "h": 428
+ },
+ "ave-vermelha-cima": {
+  "w": 502,
+  "h": 442
+ },
+ "ave-vermelha-meio": {
+  "w": 692,
+  "h": 303
+ },
+ "ave-vermelha-baixo": {
+  "w": 552,
+  "h": 418
+ },
+ "pomba-cima": {
+  "w": 446,
+  "h": 466
+ },
+ "pomba-meio": {
+  "w": 698,
+  "h": 335
+ },
+ "pomba-baixo": {
+  "w": 548,
+  "h": 384
+ },
+ "jesus-menino-serrando-a": {
+  "w": 724,
+  "h": 829
+ },
+ "jesus-menino-serrando-b": {
+  "w": 785,
+  "h": 826
+ },
+ "pedro-dormindo": {
+  "w": 470,
+  "h": 767
+ },
+ "tiago-dormindo": {
+  "w": 469,
+  "h": 772
+ }
+}
